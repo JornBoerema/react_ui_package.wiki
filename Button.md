@@ -37,4 +37,4 @@ export default App;
 * md
 * lg
 * xl
-* 2xl
+* xxl
