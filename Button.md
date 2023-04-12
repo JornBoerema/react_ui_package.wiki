@@ -1,12 +1,14 @@
 # Button
 ## Simple button example
 ``` javascript
-import Button from "./components/Button.tsx";
-import { Edit01 } from "./components/icons/index";
+import { Button } from "./components/Button/Button";
+import { ButtonVariant } from "./components/Button/ButtonVariant";
+import { ButtonSize } from "./components/Button/ButtonSize";
+import { Edit01 } from "./components/icons/index.js";
 
 function App() {
     return (
-        <Button title={"Edit"} leadingicon={<Edit01 />} variant="secondary-color" size="sm" />
+        <Button leadingicon={<Edit01 />} variant={ButtonVariant.secondaryColor} size={ButtonSize.sm}>Edit</Button>
     );
 }
 
@@ -25,10 +27,10 @@ export default App;
 
 ## Button variants
 * primary
-* secondary-gray
-* secondary-color
-* tertiary-gray
-* tertiary-color
+* secondaryGray
+* secondaryColor
+* tertiaryGray
+* tertiaryColor
 * error
 
 ## Button sizes
