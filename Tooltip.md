@@ -22,8 +22,8 @@ export default App;
 ## Tooltip props
 | Name         | Type                     | Default | Description                                         |
 |--------------|--------------------------|---------|-----------------------------------------------------|
-| title        | string                   | primary | Change the title of the tooltip                     |
-| position     | TooltipPosition enum     | sm      | Change the position of the tooltip                  |
+| title        | string                   |         | Change the title of the tooltip                     |
+| position     | TooltipPosition enum     |         | Change the position of the tooltip                  |
 | className    | string                   |         | Custom classes that needs to be added to the tooltip|
 
 ## Tooltip positions
