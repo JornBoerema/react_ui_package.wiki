@@ -1,6 +1,7 @@
 # Button
 ## Simple button example
 ``` javascript
+import React from "react";
 import { Button } from "./components/Button/Button";
 import { ButtonVariant } from "./components/Button/ButtonVariant";
 import { ButtonSize } from "./components/Button/ButtonSize";
