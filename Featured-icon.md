@@ -1,5 +1,5 @@
-# FeaturedIcon
-## Simple FeaturedIcon example
+# Featured icon
+## Simple featured icon example
 ``` javascript
 import React from "react";
 import { FeaturedIcon } from "./components/FeaturedIcon/FeaturedIcon";
