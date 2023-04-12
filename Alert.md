@@ -18,8 +18,8 @@ export default App;
 | Name         | Type                     | Default | Description                                         |
 |--------------|--------------------------|---------|-----------------------------------------------------|
 | variant      | AlertVariant enum        |         | Change the variant of the alert                     |
-| title        | string                   |         | Change the title of the tooltip                     |
-| content      | string                   |         | Content of the alert                                |
+| title        | string                   |         | Change the title of the alert                       |
+| content      | string                   |         | Change the Content of the alert                     |
 
 ## Alert variants
 * primary
